@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>ToolMasterAZ - Free Tools</title>
+<style>body{font-family:Arial;text-align:center;background:#f0f4ff}h1{color:#1a2aff}input{padding:10px;width:80%}button{padding:10px 20px;background:#1a2aff;color:white;border:none;margin-top:10px}</style>
+</head>
+<body>
+<h1>ToolMasterAZ</h1>
+<p>Free Online Tools - By AZ</p>
+<h2>QR Code Generator</h2>
+<input id="text" placeholder="Yahan Link Ya Naam Likho">
+<br><button onclick="make()">QR Banao</button>
+<br><br><img id="qr">
+<script>
+function make(){
+let t=document.getElementById('text').value;
+document.getElementById('qr').src='https://api.qrserver.com/v1/create-qr-code/?size=200x200&data='+t;
+}
+</script>
+</body>
+</html>
